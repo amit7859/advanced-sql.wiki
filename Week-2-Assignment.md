@@ -1,5 +1,3 @@
-# Week 2 Assignment 
-
 The refactored SQL is shown below. The code works as follows: 
 - The first CTE, `customers_with_geolocation` joins the `customer_data` table with the `customer_address` table and matches the customers' city and state against the `us_cities` table (taking care to ignore surrounding whitespace and case sensitivity) to include each customer's geolocation data. 
 - The second CTE, `food_preferences_count` calculates the count of each customer's active food preferences.
