@@ -99,7 +99,6 @@ most_viewed_recipe_per_day as (
         recipe_count
     from recipes_per_day 
     qualify row_number() over (partition by session_date order by recipe_count desc) = 1
-    order by session_date
 ), 
 sessions_per_day as (
     select
